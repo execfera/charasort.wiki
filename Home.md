@@ -9,3 +9,4 @@ Feel free to add your own to the list!
  * [Danganronpa Sorter](https://sort.hazu.moe/dr/)
  * [Fate/Grand Order Sorter](https://sort.hazu.moe/fgo/)
  * [Metal Gear Revengance Sorter](https://sort.hazu.moe/mgr/)
+ * [Keyakizaka46 Members Sorter](http://thanik.github.io/keyaki/)
