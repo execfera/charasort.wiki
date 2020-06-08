@@ -5,7 +5,7 @@ Feel free to add your own to the list!
  * [Hyperdimension Neptunia Sorter](https://jamessliu.com/NepSort/) - [Source](https://github.com/james7132/NepSort)
  * [Idol M@ster Sorter](https://imas.jamessliu.com/) - [Source](https://github.com/james7132/ImasSort) 
  * [FumoFumo Sorter](https://fumo.jamessliu.com/) - [Source](https://github.com/james7132/fumosort) 
- * [Neptunia Sorter](https://nep.jamessliu.com/) - [Source](https://github.com/james7132/NepSorter) 
+ * [Neptunia Sorter](https://nep.jamessliu.com/) - [Source](https://github.com/james7132/NepSort) 
  * [100% Orange Juice Sorter (ded)](https://sort.hazu.moe/100oj/)
  * [100% Orange Juice! Sorter](https://cynaba.github.io/ojsort/)
  * [Disneyland Sorter](https://sort.hazu.moe/dlr/)
