@@ -13,3 +13,4 @@ Feel free to add your own to the list!
  * [Fate/Grand Order Sorter](https://sort.hazu.moe/fgo/)
  * [Metal Gear Revengance Sorter](https://sort.hazu.moe/mgr/)
  * [Keyakizaka46 Members Sorter](http://thanik.github.io/keyaki/)
+ * [MGE Monster Girl Sorter](https://kikasuru.github.io/mge-charasort/) - [Source](https://github.com/Kikasuru/mge-charasort)
