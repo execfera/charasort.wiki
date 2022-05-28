@@ -17,3 +17,4 @@ Feel free to add your own to the list!
  * [Nogizaka46 Song Sorter](https://yzuriha.github.io/N46Sort/) - [Source](https://github.com/Yzuriha/N46Sort)
  * [Girls Und Panzer Sorter](https://masterdalk.xyz/gupsort/) - [Source](https://github.com/MasterDalK/charasort)
  * [Love Live Song Sorter](https://rudeous.github.io/LoveLiveSongSorter/)
+ * [Genshin Impact Sorter](https://4chanmeta.github.io/genshin-sorter/) - [Source](https://github.com/4ChanMeta/genshin-sorter)
