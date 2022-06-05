@@ -18,3 +18,4 @@ Feel free to add your own to the list!
  * [Girls Und Panzer Sorter](https://masterdalk.xyz/gupsort/) - [Source](https://github.com/MasterDalK/charasort)
  * [Love Live Song Sorter](https://rudeous.github.io/LoveLiveSongSorter/)
  * [Genshin Impact Sorter](https://4chanmeta.github.io/genshin-sorter/) - [Source](https://github.com/4ChanMeta/genshin-sorter)
+ * [Xeno Sorter](https://reinasakuraba.github.io/xenosort/) - [Source](https://github.com/ReinaSakuraba/xenosort)
