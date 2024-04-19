@@ -21,3 +21,4 @@ Feel free to add your own to the list!
  * [Xeno Sorter](https://reinasakuraba.github.io/xenosort/) - [Source](https://github.com/ReinaSakuraba/xenosort)
  * [NFL Team Sorter](https://roberttaylorv.github.io/nfl-sorter/)
  * [Blue Archive Sorter](https://ba-sort.netlify.app/) - [Source](https://github.com/simpelplant/charasort-bluearchive)
+ * [Caravan Stories Sorter](https://wobuffet3.github.io/cs-sorter/) - [Source](https://github.com/wobuffet3/cs-sorter)
