@@ -16,6 +16,7 @@ Feel free to add your own to the list!
  * [Blue Archive Sorter](https://ba-sort.netlify.app/) - [Source](https://github.com/simpelplant/charasort-bluearchive)
  * [Caravan Stories Sorter](https://wobuffet3.github.io/cs-sorter/) - [Source](https://github.com/wobuffet3/cs-sorter)
  * [Lessons in Love Sorter](https://lil.shatranj.space/) - [Source](https://github.com/SomiaWhiteRing/lil-charasort)
+ * [Mahjong Soul Sorter](https://fuugarlu.github.io/majsort/) - [Source](https://github.com/Fuugarlu/majsort)
 
 No longer hosted:
 
