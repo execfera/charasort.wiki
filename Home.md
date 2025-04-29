@@ -18,6 +18,7 @@ Feel free to add your own to the list!
  * [Lessons in Love Sorter](https://lil.shatranj.space/) - [Source](https://github.com/SomiaWhiteRing/lil-charasort)
  * [Mahjong Soul Sorter](https://fuugarlu.github.io/majsort/) - [Source](https://github.com/Fuugarlu/majsort)
  * [Milk Factory Sorter](https://lemmejack.github.io/MFOppai-Sorter/) - [Source](https://github.com/LemmeJack/MFOppai-Sorter)
+ * [Limbus Company ID sorter](https://poweruphero3.github.io/limbussort/) - [Source](https://github.com/PowerUpHero3/limbussort)
 
 No longer hosted:
 
